@@ -13,7 +13,7 @@ const problems = [
     icon: EyeOff,
     title: "Invisible Online",
     description:
-      "Potential customers are searching for services like yours, but your business isn't making the right first impression online.",
+      "Potential customers are searching for services like yours, but your business isn&apos;t making the right first impression online.",
     number: "01",
   },
   {
@@ -34,7 +34,7 @@ const problems = [
     icon: Smartphone,
     title: "Poor Mobile Experience",
     description:
-      "A website that doesn't work properly on mobile devices creates frustration and drives visitors away.",
+      "A website that doesn&apos;t work properly on mobile devices creates frustration and drives visitors away.",
     number: "04",
   },
   {
@@ -134,11 +134,11 @@ export default function PainPoints() {
         <div className="mt-12 flex flex-col items-start justify-between gap-6 rounded-3xl bg-primary-light p-8 md:flex-row md:items-center md:p-10">
           <div>
             <h3 className="text-2xl font-bold text-foreground">
-              Your website should be your business's biggest asset.
+              Your website should be your business&apos;s biggest asset.
             </h3>
 
             <p className="mt-2 text-muted">
-              It's time to turn your online presence into an opportunity.
+              It&apos;s time to turn your online presence into an opportunity.
             </p>
           </div>
 

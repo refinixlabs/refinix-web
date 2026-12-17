@@ -106,7 +106,7 @@
 //       setStatus({
 //         type: "success",
 //         message:
-//           "Your inquiry has been sent successfully. We'll get back to you soon!",
+//           "Your inquiry has been sent successfully. We&apos;ll get back to you soon!",
 //       });
 //     } catch (error) {
 //       setStatus({
@@ -170,11 +170,11 @@
 //                 className="text-2xl font-bold tracking-tight text-foreground sm:text-3xl"
 //               >
 //                 Have a project in mind?
-//                 <span className="text-primary"> Let's talk.</span>
+//                 <span className="text-primary"> Let&apos;s talk.</span>
 //               </h2>
 
 //               <p className="mt-2 text-sm leading-6 text-muted">
-//                 Tell us what you're looking to build. We'll get back to you to
+//                 Tell us what you&apos;re looking to build. We&apos;ll get back to you to
 //                 discuss your project.
 //               </p>
 //             </div>
@@ -555,7 +555,7 @@ export default function ContactForm() {
         <span className="text-left">
           <span className="block text-sm font-bold">Request a Callback</span>
           <span className="block text-[11px] text-white/80">
-            Let's discuss your project
+            Let&apos;s discuss your project
           </span>
         </span>
 
@@ -594,11 +594,11 @@ export default function ContactForm() {
                   id="contact-form-title"
                   className="text-2xl font-bold tracking-tight text-foreground sm:text-3xl"
                 >
-                  Let's discuss your project.
+                  Let&apos;s discuss your project.
                 </h2>
 
                 <p className="mt-3 max-w-md text-sm leading-6 text-muted">
-                  Share a few details and we'll call you to understand your
+                  Share a few details and we&apos;ll call you to understand your
                   requirements.
                 </p>
               </div>
@@ -616,8 +616,8 @@ export default function ContactForm() {
                 </h3>
 
                 <p className="mx-auto mt-3 max-w-sm text-sm leading-7 text-muted">
-                  We've received your callback request. Our team will contact
-                  you soon to discuss your project.
+                  We&apos;ve received your callback request. Our team will
+                  contact you soon to discuss your project.
                 </p>
 
                 <button
@@ -752,7 +752,8 @@ export default function ContactForm() {
                   </button>
 
                   <p className="text-center text-xs leading-5 text-muted">
-                    We'll contact you to discuss your project. No obligation.
+                    We&apos;ll contact you to discuss your project. No
+                    obligation.
                   </p>
                 </form>
               </div>

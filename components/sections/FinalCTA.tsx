@@ -27,7 +27,7 @@ export default function FinalCTA() {
             <div className="max-w-2xl">
               <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm font-semibold text-primary">
                 <span className="h-2 w-2 rounded-full bg-primary" />
-                Let's Build Something Great
+                Let&apos;s Build Something Great
               </span>
 
               <h2 className="mt-7 text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
@@ -38,8 +38,8 @@ export default function FinalCTA() {
 
               <p className="mt-6 max-w-xl text-base leading-8 text-white/60 sm:text-lg">
                 Whether you need a new website, a redesign, or a custom digital
-                solution, let's discuss how Refinix can help your business move
-                forward.
+                solution, let&apos;s discuss how Refinix can help your business
+                move forward.
               </p>
 
               <div className="mt-8 space-y-3">
@@ -80,11 +80,12 @@ export default function FinalCTA() {
               </p>
 
               <h3 className="mt-3 text-2xl font-bold text-white">
-                Let's Talk.
+                Let&apos;s Talk.
               </h3>
 
               <p className="mt-2 text-sm leading-7 text-white/55">
-                Have an idea or a project in mind? We'd love to hear about it.
+                Have an idea or a project in mind? We&apos;d love to hear about
+                it.
               </p>
 
               <div className="mt-7 space-y-5">

@@ -44,7 +44,7 @@ const reasons = [
     icon: Headphones,
     title: "Support Beyond Launch",
     description:
-      "Our work doesn't have to end when your website goes live. We can help with improvements and ongoing maintenance.",
+      "Our work doesn&apos;t have to end when your website goes live. We can help with improvements and ongoing maintenance.",
   },
 ];
 
@@ -98,7 +98,7 @@ export default function WhyRefinix() {
               rel="noopener noreferrer"
               className="mt-9 inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-primary-hover"
             >
-              Let's Discuss Your Project
+              Let&apos;s Discuss Your Project
               <ArrowUpRight size={18} />
             </a>
           </div>
