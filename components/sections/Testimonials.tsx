@@ -205,7 +205,7 @@ export default function Testimonials() {
           {testimonials.map((testimonial) => (
             <article
               key={`${testimonial.name}-${testimonial.role}`}
-              className={`group relative flex flex-col rounded-3xl border border-border bg-background p-7 transition-all duration-300 hover:-translate-y-1 hover:border-primary/30 hover:shadow-xl hover:shadow-foreground/5 sm:p-8 ${
+              className={`group relative flex flex-col rounded-3xl border border-(--primary)/40 bg-background p-7 transition-all duration-300 hover:-translate-y-1 hover:border-primary/30 hover:shadow-xl hover:shadow-foreground/5 sm:p-8 ${
                 count === 1 ? "p-9 sm:p-12" : ""
               }`}
             >

@@ -111,8 +111,8 @@ export default function WhyRefinix() {
               return (
                 <div
                   key={reason.title}
-                  className={`group rounded-2xl border border-border bg-background p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary/30 hover:shadow-xl hover:shadow-primary/5 ${
-                    index === 0 || index === 3 ? "sm:translate-y-8" : ""
+                  className={`group rounded-2xl border border-(--primary)/40 bg-background p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary/30 hover:shadow-xl hover:shadow-primary/5 ${
+                    index === 0 || index === 3 ? "sm:translate-y-1" : ""
                   }`}
                 >
                   <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary-light text-primary transition-colors group-hover:bg-primary group-hover:text-white">

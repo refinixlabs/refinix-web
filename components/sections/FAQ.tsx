@@ -74,7 +74,7 @@ export default function FAQ() {
               with Refinix Solutions.
             </p>
 
-            <div className="mt-9 rounded-2xl border border-border bg-background p-6">
+            <div className="mt-9 rounded-2xl border border-primary/40 bg-background p-6">
               <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-primary-light text-primary">
                 <MessageCircle size={22} />
               </div>
@@ -84,7 +84,8 @@ export default function FAQ() {
               </h3>
 
               <p className="mt-2 text-sm leading-7 text-muted">
-                Can&apos;t find what you&apos;re looking for? Talk to us directly.
+                Can&apos;t find what you&apos;re looking for? Talk to us
+                directly.
               </p>
 
               <a
@@ -108,7 +109,7 @@ export default function FAQ() {
                 <div
                   key={faq.question}
                   className={`overflow-hidden rounded-2xl border bg-background transition-colors ${
-                    isOpen ? "border-primary/30" : "border-border"
+                    isOpen ? "border-primary/60" : "border-primary/30"
                   }`}
                 >
                   <button

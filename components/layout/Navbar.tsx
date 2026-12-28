@@ -3,6 +3,8 @@
 import { useState } from "react";
 import Link from "next/link";
 import { Menu, X, ArrowUpRight } from "lucide-react";
+import Image from "next/image";
+import LOGO from "/public/2.jpg";
 
 const navLinks = [
   { label: "Services", href: "#services" },
@@ -18,11 +20,17 @@ export default function Navbar() {
     "https://wa.me/919412190210?text=Hi%20Refinix%2C%20I%20want%20to%20discuss%20a%20website%20project.";
 
   return (
-    <header className="sticky top-0 z-50 border-b border-gray-100 bg-white/90 backdrop-blur-xl">
+    <header className="sticky top-0 z-50 border-b border-gray-100 bg-white">
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
         {/* LOGO */}
         <Link href="/" className="text-2xl font-black tracking-tight">
-          refinix<span className="text-blue-600">.</span>
+          <Image
+            src={LOGO}
+            width={100}
+            height={100}
+            alt="Refinix Solution Logo"
+            className="h-16 w-16 rounded-2xl"
+          />
         </Link>
 
         {/* DESKTOP LINKS */}
@@ -43,7 +51,7 @@ export default function Navbar() {
           href={whatsapp}
           target="_blank"
           rel="noopener noreferrer"
-          className="hidden items-center gap-2 rounded-full bg-blue-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-700 md:flex"
+          className="hidden items-center gap-2 rounded-full  bg-(--primary) px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-700 md:flex"
         >
           Let&apos;s Talk
           <ArrowUpRight size={16} />
@@ -79,7 +87,7 @@ export default function Navbar() {
               href={whatsapp}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center justify-center gap-2 rounded-full bg-blue-600 px-5 py-3 font-semibold text-white"
+              className="flex items-center justify-center gap-2 rounded-full bg-(--primary) px-5 py-3 font-semibold text-white"
             >
               Let&apos;s Talk
               <ArrowUpRight size={16} />

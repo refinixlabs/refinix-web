@@ -109,7 +109,7 @@ export default function Services() {
             return (
               <article
                 key={service.number}
-                className="group relative flex flex-col rounded-3xl border border-border bg-white p-8 transition duration-300 hover:-translate-y-1 hover:border-primary/30 hover:shadow-xl hover:shadow-primary/5"
+                className="group relative flex flex-col rounded-3xl border border-(--primary)/40 bg-white p-8 transition duration-300 hover:-translate-y-1 hover:border-primary/30 hover:shadow-xl hover:shadow-primary/5"
               >
                 {/* Top */}
                 <div className="flex items-center justify-between">

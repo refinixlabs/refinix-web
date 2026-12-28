@@ -154,7 +154,7 @@ export default function Portfolio() {
             return (
               <article
                 key={project.number}
-                className="group overflow-hidden rounded-3xl border border-border bg-background transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-foreground/5"
+                className="group overflow-hidden rounded-3xl border border-(--primary)/40 bg-background transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-foreground/5"
               >
                 {/* Website preview */}
                 <div className="relative p-3 sm:p-4">
@@ -195,8 +195,11 @@ export default function Portfolio() {
                     </p>
                   </div>
 
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-border text-foreground transition-colors group-hover:border-primary group-hover:bg-primary group-hover:text-white">
-                    <ArrowUpRight size={19} />
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-(--primary)/40 text-foreground transition-colors group-hover:border-primary group-hover:bg-primary group-hover:text-white">
+                    <ArrowUpRight
+                      size={19}
+                      className="text-(--primary)/40 group-hover:text-white"
+                    />
                   </span>
                 </div>
               </article>
@@ -211,8 +214,8 @@ export default function Portfolio() {
           </h3>
 
           <p className="mx-auto mt-3 max-w-xl text-sm leading-7 text-muted">
-            Tell us about your business and let&apos;s create a website that works
-            for your goals.
+            Tell us about your business and let&apos;s create a website that
+            works for your goals.
           </p>
 
           <a

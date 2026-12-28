@@ -90,7 +90,7 @@ export default function PainPoints() {
             return (
               <article
                 key={problem.number}
-                className="group relative rounded-3xl border border-border bg-white p-8 transition duration-300 hover:-translate-y-1 hover:border-primary/30 hover:shadow-xl hover:shadow-primary/5"
+                className="group relative rounded-3xl border border-(--primary)/40 bg-white p-8 transition duration-300 hover:-translate-y-1 hover:border-primary/30 hover:shadow-xl hover:shadow-primary/5"
               >
                 {/* Number */}
                 <div className="absolute right-7 top-7 text-sm font-semibold text-gray-300 transition group-hover:text-primary">

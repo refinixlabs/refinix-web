@@ -84,7 +84,7 @@ export default function Process() {
             return (
               <div
                 key={step.number}
-                className="relative rounded-2xl border border-border bg-background p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary/30 hover:shadow-xl hover:shadow-primary/5"
+                className="relative rounded-2xl border border-(--primary)/40 bg-background p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary/30 hover:shadow-xl hover:shadow-primary/5"
               >
                 <div className="flex items-center justify-between">
                   <span className="text-sm font-bold tracking-widest text-primary">

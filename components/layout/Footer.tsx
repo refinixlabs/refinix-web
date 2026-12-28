@@ -5,6 +5,8 @@ import {
   FaLinkedin as Linkedin,
   FaInstagram as Instagram,
 } from "react-icons/fa";
+import Image from "next/image";
+import LOGO from "/public/2.jpg";
 
 const quickLinks = [
   { label: "Home", href: "#home" },
@@ -36,7 +38,13 @@ export default function Footer() {
               href="/"
               className="inline-flex items-center text-3xl font-bold tracking-tight text-white"
             >
-              refinix<span className="text-primary">.</span>
+              <Image
+                src={LOGO}
+                width={100}
+                height={100}
+                alt="Refinix Solution Logo"
+                className="h-16 w-16 rounded-2xl"
+              />
             </Link>
 
             <p className="mt-5 max-w-xs text-sm leading-7 text-white/55">
